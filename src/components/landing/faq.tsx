@@ -5,6 +5,9 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
+import { MessageCircle } from 'lucide-react';
 
 const faqs = [
   {
@@ -29,10 +32,21 @@ const faqs = [
   },
 ];
 
+const whatsappLink = process.env.NEXT_PUBLIC_WHATSAPP_LINK || '#';
+
 const Faq: FC = () => {
   return (
     <section className="w-full py-12 md:py-24">
       <div className="container mx-auto max-w-3xl px-4">
+        <div className="text-center mb-12">
+            <Button asChild variant="outline" className="rounded-2xl border-white/20 hover:bg-white/10 hover:text-white">
+                <Link href={whatsappLink} target='_blank' rel="noopener noreferrer">
+                    <MessageCircle className="h-5 w-5 mr-2"/>
+                    Dúvidas? Fale comigo no WhatsApp
+                </Link>
+            </Button>
+        </div>
+
         <div className="text-center">
           <h2 className="text-2xl font-bold tracking-tighter md:text-4xl">
             Perguntas Frequentes
