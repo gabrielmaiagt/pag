@@ -6,7 +6,7 @@ import { CTAButton } from '../cta-button';
 const Hero: FC = () => {
   return (
     <section className="relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-transparent"></div>
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[150%] h-[800px] -translate-y-[40%] rounded-full bg-[radial-gradient(ellipse_at_center,hsl(var(--accent)/.15)_0%,transparent_50%)] pointer-events-none"></div>
       <div className="max-w-5xl mx-auto px-4 md:px-6 pt-16 md:pt-24 pb-12 md:pb-16 relative">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-[-0.02em]">
