@@ -27,6 +27,17 @@ const Benefits: FC = () => {
             <p className="text-[var(--muted)]">Página leve, mobile-first e CTA sempre visível.</p>
           </div>
         </div>
+
+        <div className="mt-10 text-center">
+            <a href="#comprar"
+               className="inline-flex items-center justify-center h-12 px-7 rounded-2xl font-semibold
+                          shadow-[0_10px_30px_-10px_rgba(34,211,238,.6)]
+                          bg-[var(--accent)] text-[#042026]
+                          hover:brightness-110 active:translate-y-[1px] transition">
+              QUERO CONSTRUIR MINHA PÁGINA
+            </a>
+        </div>
+
       </div>
     </section>
   );

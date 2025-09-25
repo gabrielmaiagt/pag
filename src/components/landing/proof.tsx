@@ -39,6 +39,17 @@ const Proof: FC = () => {
         </div>
 
         <p className="mt-3 text-sm text-[var(--muted)] text-center md:text-left">Do zero ao ar em menos de 1 dia.</p>
+      
+        <div className="mt-10 text-center">
+            <a href="#comprar"
+               className="inline-flex items-center justify-center h-12 px-7 rounded-2xl font-semibold
+                          shadow-[0_10px_30px_-10px_rgba(34,211,238,.6)]
+                          bg-[var(--accent)] text-[#042026]
+                          hover:brightness-110 active:translate-y-[1px] transition">
+              QUERO CONSTRUIR MINHA PÁGINA
+            </a>
+        </div>
+
       </div>
     </section>
   );
