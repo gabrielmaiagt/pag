@@ -16,8 +16,8 @@ export default function Home() {
         <Benefits />
         <WhatYouGet />
         <Proof />
-        <Faq />
         <FinalCta />
+        <Faq />
       </main>
       <Footer />
     </div>
