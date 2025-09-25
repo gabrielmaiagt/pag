@@ -7,7 +7,7 @@ const About: FC = () => {
       <div className="max-w-5xl mx-auto px-4 md:px-6">
         <div className="flex flex-col md:flex-row items-center text-center md:text-left gap-8 max-w-4xl mx-auto">
           <Image
-            src="https://picsum.photos/seed/gabriel/128/128"
+            src="https://i.postimg.cc/6QhsHYgB/Captura-de-tela-2025-09-25-193318.png"
             alt="Gabriel Maia"
             width={128}
             height={128}
