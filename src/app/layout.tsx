@@ -29,6 +29,9 @@ export default function RootLayout({
             --card:rgba(255,255,255,.05); 
             --accent:#22D3EE;
           }
+          html {
+            scroll-behavior: smooth;
+          }
           html, body {
             font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
           }
