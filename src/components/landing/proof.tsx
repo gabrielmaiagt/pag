@@ -1,4 +1,5 @@
 import type { FC } from 'react';
+import { CTAButton } from '../cta-button';
 
 const images = [
   {
@@ -27,27 +28,27 @@ const Proof: FC = () => {
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
           {images.map((image, index) => (
-            <figure key={index} className="relative overflow-hidden rounded-2xl border border-[var(--border)]">
+            <figure key={index} className="relative overflow-hidden rounded-2xl border">
               <img src={image.src}
                    alt={image.alt} className="h-40 md:h-44 w-full object-cover opacity-[.92]"></img>
               <figcaption className="absolute bottom-2 left-2 text-xs font-semibold
-                                     bg-[var(--card)] backdrop-blur px-2.5 py-1 rounded-full border border-[var(--border)]">
+                                     bg-card/80 backdrop-blur px-2.5 py-1 rounded-full border">
                 {image.alt}
               </figcaption>
             </figure>
           ))}
         </div>
 
-        <p className="mt-3 text-sm text-[var(--muted)] text-center md:text-left">Do zero ao ar em menos de 1 dia.</p>
+        <p className="mt-3 text-sm text-muted-foreground text-center md:text-left">Do zero ao ar em menos de 1 dia.</p>
       
         <div className="mt-10 text-center">
-            <a href="#comprar"
-               className="inline-flex items-center justify-center h-12 px-7 rounded-2xl font-semibold
-                          shadow-[0_10px_30px_-10px_rgba(34,211,238,.6)]
-                          bg-[var(--accent)] text-[#042026]
+            <CTAButton href="#comprar"
+               className="h-12 px-7 rounded-2xl font-semibold
+                          shadow-[0_10px_30px_-10px_hsl(var(--accent)/.4)]
+                          bg-accent text-accent-foreground
                           hover:brightness-110 active:translate-y-[1px] transition">
               QUERO CONSTRUIR MINHA PÁGINA
-            </a>
+            </CTAButton>
         </div>
 
       </div>

@@ -15,29 +15,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" className="dark">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
-        <style>{`
-          :root { 
-            --bg:#0B0F14; 
-            --text:#E6E9EF; 
-            --muted:#b1bac4; 
-            --border:rgba(255,255,255,.08); 
-            --card:rgba(255,255,255,.05); 
-            --accent:#22D3EE;
-          }
-          html {
-            scroll-behavior: smooth;
-          }
-          html, body {
-            font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-          }
-        `}</style>
       </head>
-      <body className="bg-[var(--bg)] text-[var(--text)] antialiased">
+      <body className="antialiased">
         <FirebaseClientProvider>
           {children}
         </FirebaseClientProvider>

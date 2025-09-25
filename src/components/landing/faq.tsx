@@ -45,7 +45,7 @@ const Faq: FC = () => {
       <div className="max-w-5xl mx-auto px-4 md:px-6">
          <div className="max-w-3xl mx-auto">
             <div className="text-center mb-10">
-                <Button asChild variant="outline" className="rounded-xl border-[var(--border)] bg-transparent hover:bg-white/5 hover:text-[var(--text)] text-[var(--muted)] transition-colors">
+                <Button asChild variant="outline" className="rounded-xl bg-transparent hover:bg-accent/10 hover:text-accent-foreground transition-colors">
                     <Link href={whatsappLink} target='_blank' rel="noopener noreferrer">
                         <MessageCircle className="h-4 w-4 mr-2"/>
                         Dúvidas? Fale comigo no WhatsApp
@@ -61,11 +61,11 @@ const Faq: FC = () => {
             <div className="pt-8">
               <Accordion type="single" collapsible className="w-full">
                 {faqs.map((faq, index) => (
-                  <AccordionItem key={index} value={`item-${index}`} className="border-[var(--border)]">
-                    <AccordionTrigger className="text-lg font-semibold text-left hover:no-underline text-[var(--text)]">
+                  <AccordionItem key={index} value={`item-${index}`}>
+                    <AccordionTrigger className="text-lg font-semibold text-left hover:no-underline text-foreground">
                       {faq.question}
                     </AccordionTrigger>
-                    <AccordionContent className="pt-2 text-base text-[var(--muted)]">
+                    <AccordionContent className="pt-2 text-base text-muted-foreground">
                       {faq.answer}
                     </AccordionContent>
                   </AccordionItem>
