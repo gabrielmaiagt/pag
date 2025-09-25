@@ -1,6 +1,6 @@
 import type { FC } from 'react';
 import { CTAButton } from '@/components/cta-button';
-import { Gift, Users, FileText, Plus } from 'lucide-react';
+import { Gift, Users, FileText, Plus, Check } from 'lucide-react';
 
 const bonuses = [
   {
@@ -50,10 +50,23 @@ const FinalCta: FC = () => {
           <h3 className="text-2xl md:text-3xl font-extrabold">Construa sua própria página de vendas</h3>
           <p className="mt-2 text-[var(--muted)]">Acesso imediato para criar, publicar e seguir em frente. Hoje.</p>
 
-          <div className="my-6 flex items-center justify-center gap-2 text-[var(--muted)]">
-            <span>Curso completo</span>
-            <Plus className="h-4 w-4 opacity-50" />
-            <span>3 bônus (<span className="line-through opacity-70">R$ 341</span>)</span>
+          <div className="my-8 flex flex-col items-center justify-center gap-4 text-[var(--muted)]">
+            <div className="flex items-center gap-3">
+              <Check className="h-5 w-5 text-green-400" />
+              <span>Curso completo</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <Check className="h-5 w-5 text-green-400" />
+              <span>Comunidade Exclusiva</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <Check className="h-5 w-5 text-green-400" />
+              <span>Templates de Copy</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <Check className="h-5 w-5 text-green-400" />
+              <span>Checklist de Lançamento</span>
+            </div>
           </div>
 
           <div className="text-4xl md:text-5xl font-extrabold tracking-[-0.02em]">R$ 29,90</div>
