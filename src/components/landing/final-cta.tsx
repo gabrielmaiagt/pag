@@ -1,6 +1,6 @@
 import type { FC } from 'react';
 import { CTAButton } from '@/components/cta-button';
-import { Gift, Users, FileText } from 'lucide-react';
+import { Gift, Users, FileText, Plus } from 'lucide-react';
 
 const bonuses = [
   {
@@ -50,7 +50,13 @@ const FinalCta: FC = () => {
           <h3 className="text-2xl md:text-3xl font-extrabold">Construa sua própria página de vendas</h3>
           <p className="mt-2 text-[var(--muted)]">Acesso imediato para criar, publicar e seguir em frente. Hoje.</p>
 
-          <div className="mt-6 text-4xl md:text-5xl font-extrabold tracking-[-0.02em]">R$ 29,90</div>
+          <div className="my-6 flex items-center justify-center gap-2 text-[var(--muted)]">
+            <span>Curso completo</span>
+            <Plus className="h-4 w-4 opacity-50" />
+            <span>3 bônus (<span className="line-through opacity-70">R$ 341</span>)</span>
+          </div>
+
+          <div className="text-4xl md:text-5xl font-extrabold tracking-[-0.02em]">R$ 29,90</div>
           <p className="text-sm text-[var(--muted)] mt-1">Pagamento único • Acesso vitalício</p>
 
           <CTAButton href="/backredirect"
