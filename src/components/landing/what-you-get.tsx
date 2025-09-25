@@ -2,6 +2,7 @@ import { CheckCircle } from 'lucide-react';
 import type { FC } from 'react';
 
 const items = [
+  'Videoaulas diretas e práticas, sem enrolação.',
   'Passo a passo para montar sua página e funil do seu jeito.',
   'Textos-guia: headlines, bullets, FAQ e CTAs para adaptar.',
   'Boas práticas de layout e microdetalhes de conversão.',
