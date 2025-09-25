@@ -1,6 +1,6 @@
 import type { FC } from 'react';
 import { CTAButton } from '@/components/cta-button';
-import { Gift, Users, FileText, Plus, Check } from 'lucide-react';
+import { Gift, Users, FileText, Check, ShieldCheck } from 'lucide-react';
 
 const bonuses = [
   {
@@ -50,11 +50,8 @@ const FinalCta: FC = () => {
           <h3 className="text-2xl md:text-3xl font-extrabold">Construa sua própria página de vendas</h3>
           <p className="mt-2 text-[var(--muted)]">Acesso imediato para criar, publicar e seguir em frente. Hoje.</p>
 
-          <div className="my-8 flex flex-col items-center justify-center gap-4 text-[var(--muted)]">
-            <div className="flex items-center gap-3">
-              <Check className="h-5 w-5 text-green-400" />
-              <span>Curso completo</span>
-            </div>
+          <div className="my-8 flex flex-col items-center justify-center gap-4 text-sm text-[var(--muted)]">
+            <p className="font-semibold text-[var(--text)]">MAIS 3 BÔNUS EXCLUSIVOS:</p>
             <div className="flex items-center gap-3">
               <Check className="h-5 w-5 text-green-400" />
               <span>Comunidade Exclusiva</span>
@@ -78,12 +75,20 @@ const FinalCta: FC = () => {
                     bg-[var(--accent)] text-[#042026] hover:bg-[var(--accent)] hover:brightness-110 transition">
             QUERO CONSTRUIR MINHA PÁGINA
           </CTAButton>
-
-          <div className="mt-6 flex items-center justify-center gap-2 text-sm text-[var(--muted)]">
-            <svg width="18" height="18" viewBox="0 0 24 24" className="opacity-80"><path fill="currentColor" d="M12 1a11 11 0 1 0 11 11A11.013 11.013 0 0 0 12 1m-1 16l-5-5l1.41-1.41L11 13.17l6.59-6.59L19 8z"/></svg>
-            Garantia incondicional de 7 dias
-          </div>
         </div>
+
+        <div className="mt-8 rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 md:p-8 flex flex-col md:flex-row items-center gap-6">
+            <div className="flex-shrink-0">
+                <ShieldCheck className="h-16 w-16 text-[var(--accent)] opacity-80" />
+            </div>
+            <div className="text-center md:text-left">
+                <h4 className="text-lg font-semibold text-[var(--text)]">Garantia Incondicional de 7 Dias</h4>
+                <p className="mt-1 text-[var(--muted)]">
+                    Você tem 7 dias para explorar o conteúdo. Se por qualquer motivo você não estiver satisfeito, basta pedir o reembolso e você receberá 100% do seu dinheiro de volta. Sem perguntas, sem burocracia.
+                </p>
+            </div>
+        </div>
+
       </div>
     </section>
   );
