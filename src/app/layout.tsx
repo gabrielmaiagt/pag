@@ -24,7 +24,7 @@ export default function RootLayout({
           :root { 
             --bg:#0B0F14; 
             --text:#E6E9EF; 
-            --muted:#9AA4B2; 
+            --muted:#b1bac4; 
             --border:rgba(255,255,255,.08); 
             --card:rgba(255,255,255,.05); 
             --accent:#22D3EE;
