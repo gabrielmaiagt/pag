@@ -66,11 +66,14 @@ const FinalCta: FC = () => {
               </CTAButton>
             </CardFooter>
           </Card>
-          <div className="mt-8 flex items-center justify-center gap-3 text-white/70">
-            <ShieldCheck className="h-6 w-6 text-cyan-400" />
-            <p className="font-semibold">
-              Garantia de 7 dias. Se não publicar sua página, reembolso total.
-            </p>
+          <div className="mt-8 max-w-md mx-auto rounded-xl border border-white/10 bg-white/5 p-4 flex items-center gap-4">
+            <ShieldCheck className="h-10 w-10 text-cyan-400 flex-shrink-0" />
+            <div>
+              <h4 className="font-bold text-white">Garantia Incondicional de 7 dias</h4>
+              <p className="text-sm text-white/70">
+                Se não publicar sua página, devolvo seu dinheiro. Sem perguntas.
+              </p>
+            </div>
           </div>
         </div>
       </div>
