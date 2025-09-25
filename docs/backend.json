@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "Lead": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Lead",
+      "type": "object",
+      "description": "Represents a lead captured from the sales page, including UTM parameters and other tracking information.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the Lead entity."
+        },
+        "utm": {
+          "type": "string",
+          "description": "UTM parameters captured when the lead was generated. Stored as JSON string."
+        },
+        "ua": {
+          "type": "string",
+          "description": "User agent of the lead's browser."
+        },
+        "ip": {
+          "type": "string",
+          "description": "IP address of the lead, obtained from the x-forwarded-for header."
+        },
+        "ts": {
+          "type": "string",
+          "description": "Timestamp of when the lead was created. Date in ISO format",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "utm",
+        "ua",
+        "ip",
+        "ts"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/leads/{leadId}",
+        "definition": {
+          "entityName": "Lead",
+          "schema": {
+            "$ref": "#/backend/entities/Lead"
+          },
+          "description": "Stores leads generated from the sales page. Includes UTM parameters, user agent, IP address, and timestamp. Write-only access for unauthenticated users.",
+          "params": [
+            {
+              "name": "leadId",
+              "description": "The unique identifier for the lead document."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore structure is designed to primarily capture leads generated from the sales page. It uses a single collection, `/leads`, to store lead information. This flat structure simplifies data retrieval and management and aligns with the straightforward nature of the application. There's no specific authorization beyond allowing public creation, so authorization independence isn't relevant in this case. However, if more sophisticated security becomes required (e.g., to limit the rate of lead submissions or to associate leads with authenticated users), Firebase App Check should be enabled. Segregation via separate collections is not necessary here given the single entity type and the public-write nature of the `leads` collection. As for QAPs, the current setup is suitable for writing leads without read access. Adding App Check later can restrict automated submissions. No denormalization is necessary as there are no authorization dependencies."
+  }
+}
