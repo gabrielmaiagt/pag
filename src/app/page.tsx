@@ -7,6 +7,7 @@ import Proof from '@/components/landing/proof';
 import Faq from '@/components/landing/faq';
 import FinalCta from '@/components/landing/final-cta';
 import Footer from '@/components/landing/footer';
+import About from '@/components/landing/about';
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         <Funnels />
         <Proof />
         <FinalCta />
+        <About />
         <Faq />
       </main>
       <Footer />
