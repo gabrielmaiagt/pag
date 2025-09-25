@@ -15,12 +15,6 @@ const Hero: FC = () => {
             Do seu jeito, com orientação simples. Você cria, publica e segue em frente — sem ferramentas engessadas.
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-2 text-sm">
-            <span className="px-3 py-1 rounded-full border border-[var(--border)]/70 text-[var(--muted)]">R$ 29,90</span>
-            <span className="px-3 py-1 rounded-full border border-[var(--border)]/70 text-[var(--muted)]">acesso imediato</span>
-            <span className="px-3 py-1 rounded-full border border-[var(--border)]/70 text-[var(--muted)]">garantia 7 dias</span>
-          </div>
-
           <div className="mt-8">
             <a href="#comprar"
                className="inline-flex items-center justify-center h-12 px-7 rounded-2xl font-semibold
