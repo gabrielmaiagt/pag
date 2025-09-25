@@ -48,7 +48,7 @@ const Funnels: FC = () => {
 
         <div className="grid md:grid-cols-3 gap-4 md:gap-5 mt-10">
           {funnels.map((funnel) => (
-            <div key={funnel.title} className="rounded-2xl border bg-card p-5 md:p-6 text-center flex flex-col items-center transition-transform duration-300 hover:-translate-y-1">
+            <div key={funnel.title} className="rounded-2xl border bg-card p-5 md:p-6 text-center flex flex-col items-center">
               <div className="mb-4 inline-block">{funnel.icon}</div>
               <h3 className="font-semibold mb-1.5">{funnel.title}</h3>
               <p className="text-sm text-muted-foreground flex-grow">{funnel.description}</p>
