@@ -6,7 +6,7 @@ const Hero: FC = () => {
     <section className="relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-white/5 via-transparent to-transparent"></div>
       <div className="max-w-5xl mx-auto px-4 md:px-6 pt-16 md:pt-24 pb-12 md:pb-16 relative">
-        <div className="max-w-3xl">
+        <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-[-0.02em]">
             Construa página de vendas e funis completos em menos de 1 dia.
           </h1>
@@ -15,7 +15,7 @@ const Hero: FC = () => {
             Do seu jeito, com orientação simples. Você cria, publica e segue em frente — sem ferramentas engessadas.
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-2 text-sm">
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-2 text-sm">
             <span className="px-3 py-1 rounded-full border border-[var(--border)]/70 text-[var(--muted)]">R$ 29,90</span>
             <span className="px-3 py-1 rounded-full border border-[var(--border)]/70 text-[var(--muted)]">acesso imediato</span>
             <span className="px-3 py-1 rounded-full border border-[var(--border)]/70 text-[var(--muted)]">garantia 7 dias</span>
