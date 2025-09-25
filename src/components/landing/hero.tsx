@@ -1,5 +1,6 @@
 'use client';
 import type { FC } from 'react';
+import Image from 'next/image';
 
 const Hero: FC = () => {
   return (
@@ -14,6 +15,17 @@ const Hero: FC = () => {
           <p className="mt-4 md:mt-5 text-base md:text-lg text-[var(--muted)]">
             Do seu jeito, com orientação simples. Você cria, publica e segue em frente — sem ferramentas engessadas.
           </p>
+
+          <div className="mt-8">
+            <Image 
+              src="https://i.postimg.cc/J7NXpJ4P/Chat-GPT-Image-25-de-set-de-2025-19-24-24.png"
+              alt="Preview do produto"
+              width={1024}
+              height={209}
+              className="rounded-lg border border-[var(--border)] shadow-lg"
+              priority
+            />
+          </div>
 
           <div className="mt-8">
             <a href="#comprar"
