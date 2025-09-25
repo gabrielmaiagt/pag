@@ -34,7 +34,7 @@ const FinalCta: FC = () => {
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 mb-12">
           {bonuses.map((bonus) => (
-            <div key={bonus.title} className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 md:p-6 text-center">
+            <div key={bonus.title} className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 md:p-6 text-center transition-transform duration-300 hover:-translate-y-1">
                <div className="mb-3 inline-block bg-gray-800 p-2 rounded-full border border-[var(--border)]">{bonus.icon}</div>
                <h3 className="text-base font-semibold text-[var(--text)]">{bonus.title}</h3>
                <p className="mt-1.5 text-sm text-[var(--muted)] h-16">{bonus.description}</p>

@@ -40,7 +40,7 @@ const Faq: FC = () => {
       <div className="max-w-5xl mx-auto px-4 md:px-6">
          <div className="max-w-3xl mx-auto">
             <div className="text-center mb-10">
-                <Button asChild variant="outline" className="rounded-xl border-[var(--border)] bg-transparent hover:bg-white/5 hover:text-[var(--text)] text-[var(--muted)]">
+                <Button asChild variant="outline" className="rounded-xl border-[var(--border)] bg-transparent hover:bg-white/5 hover:text-[var(--text)] text-[var(--muted)] transition-colors">
                     <Link href={whatsappLink} target='_blank' rel="noopener noreferrer">
                         <MessageCircle className="h-4 w-4 mr-2"/>
                         Dúvidas? Fale comigo no WhatsApp
