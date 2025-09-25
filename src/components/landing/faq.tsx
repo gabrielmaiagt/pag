@@ -11,24 +11,29 @@ import { MessageCircle } from 'lucide-react';
 
 const faqs = [
   {
-    question: 'Preciso programar?',
-    answer: 'Você vai criar com instruções simples.',
+    question: 'Preciso saber programar para construir a página?',
+    answer:
+      'Não, o processo é guiado por instruções simples e texto claro. Você não vai escrever código do zero. A ideia é que você consiga criar, publicar e gerenciar sua página de forma autônoma, mesmo sem experiência técnica.',
   },
   {
-    question: 'Posso usar meu checkout preferido?',
-    answer: 'Sim, você coloca a URL.',
+    question: 'Posso integrar com meu checkout preferido (Kiwify, Hotmart, etc)?',
+    answer:
+      'Sim. O botão de compra pode apontar para qualquer link. Basta inserir a URL do seu checkout e a página de vendas estará conectada ao seu sistema de pagamento, seja ele qual for.',
   },
   {
-    question: 'Funciona fora de qualquer ferramenta específica?',
-    answer: 'Sim, o processo é adaptável.',
+    question: 'O que eu construir funciona em qualquer plataforma?',
+    answer:
+      'Sim. O resultado final é uma página web padrão, otimizada e leve. Ela pode ser publicada em qualquer serviço de hospedagem moderno (como Vercel, Netlify, ou Firebase Hosting), garantindo velocidade e compatibilidade.',
   },
   {
-    question: 'Tem suporte?',
-    answer: 'Suporte básico por 7 dias.',
+    question: 'Terei algum tipo de suporte se tiver dificuldades?',
+    answer:
+      'Sim. Você tem acesso a um canal de suporte individual por 7 dias para tirar dúvidas pontuais sobre o processo de criação e publicação da sua página. O objetivo é garantir que você não fique travado.',
   },
   {
-    question: 'Posso personalizar o estilo?',
-    answer: 'Sim, cores e tipografia são fáceis de alterar.',
+    question: 'É fácil personalizar o visual da página?',
+    answer:
+      'Sim. A estrutura foi pensada para ser facilmente personalizável. Você poderá alterar cores, fontes e imagens seguindo instruções simples, sem precisar mergulhar em código complexo, para deixar a página com a cara da sua marca.',
   },
 ];
 
