@@ -1,29 +1,31 @@
 /**
- * @file Overview
- * This ruleset defines security rules for a simple lead capture application.
+ * @fileoverview Firestore Security Rules for the Lead Capture Application.
  *
  * Core Philosophy:
- * This ruleset focuses on allowing anyone to create lead documents while preventing unauthorized read access. This is suitable for a sales page where collecting lead information is the primary goal.
+ * This ruleset prioritizes capturing lead data while minimizing unauthorized access.
+ * Leads can be written by unauthenticated users but cannot be read.
  *
  * Data Structure:
- * All lead data is stored in a flat `/leads/{leadId}` collection. Each document represents a single lead and includes UTM parameters, user agent, IP address, and timestamp.
+ * The application uses a flat structure with all lead data stored in the `/leads/{leadId}` collection.
  *
  * Key Security Decisions:
- * - Read access to the `/leads` collection is explicitly denied to all users. This prevents competitors or malicious actors from listing or reading lead data.
- * - Write access (specifically, create) is allowed for everyone. This enables the public sales page to capture leads.
- * - Future Enhancement: The ruleset includes a comment highlighting the importance of adding Firebase App Check to mitigate bot submissions.
+ * - Public writes (create) are allowed on the `/leads` collection to facilitate easy lead capture from the sales page.
+ * - Reads (get, list) are explicitly denied on the `/leads` collection to prevent unauthorized data access.
+ * - App Check should be enabled to mitigate abuse.
  *
+ * Denormalization for Authorization: Not applicable in this case, as authorization logic is minimal.
+ * Structural Segregation: Not applicable, as there's no need to segregate public vs. private data.
  */
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
     /**
-     * @description Allows anyone to create lead documents, but prevents reading them.
+     * @description Allows unauthenticated users to create lead documents, but prevents reading them.
      * @path /leads/{leadId}
-     * @allow (create) - Any user (or anonymous user) can create a new lead document with UTM parameters, user agent, IP address and timestamp.
-     * @deny (get, list, update, delete) - No one can read, list, update, or delete lead documents.
-     * @principle Allows public lead submission while preventing unauthorized data access.
+     * @allow (create) - An unauthenticated user can create a lead document with valid data.
+     * @deny (get, list, update, delete) - No user can read, update, or delete any lead document.
+     * @principle Allows public writes for lead capture while restricting read access.
      */
     match /leads/{leadId} {
       allow get: if false;

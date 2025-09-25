@@ -1,22 +1,3 @@
 {
-  "placeholderImages": [
-    {
-      "id": "hero-image",
-      "description": "A developer working on a laptop with code on the screen in a modern workspace.",
-      "imageUrl": "https://images.unsplash.com/photo-1523800503107-5bc3ba2a6f81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXB0b3AlMjBjb2RlfGVufDB8fHx8MTc1ODgxMTM1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "laptop code"
-    },
-    {
-      "id": "bonus-ebook",
-      "description": "A stylish cover for an e-book about sales copywriting.",
-      "imageUrl": "https://images.unsplash.com/photo-1733945711023-bb707111c16a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxlYm9vayUyMGNvdmVyfGVufDB8fHx8MTc1ODgzMDM3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "ebook cover"
-    },
-    {
-      "id": "bonus-templates",
-      "description": "A collection of beautifully designed website templates.",
-      "imageUrl": "https://images.unsplash.com/photo-1696506121021-18b5254066e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWJzaXRlJTIwdGVtcGxhdGVzfGVufDB8fHx8MTc1ODgzNTIzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "website templates"
-    }
-  ]
+  "placeholderImages": []
 }
