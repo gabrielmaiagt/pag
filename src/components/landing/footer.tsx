@@ -1,11 +1,5 @@
 import type { FC } from 'react';
 import Link from 'next/link';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/components/ui/accordion';
 
 const Footer: FC = () => {
   return (
@@ -23,21 +17,6 @@ const Footer: FC = () => {
               Suporte
             </Link>
           </div>
-        </div>
-        <div className="mt-8 max-w-2xl mx-auto">
-            <Accordion type="single" collapsible className="w-full">
-                <AccordionItem value="item-1" className="border-white/10">
-                    <AccordionTrigger className="font-semibold hover:no-underline">Detalhes técnicos (opcional)</AccordionTrigger>
-                    <AccordionContent className="pt-2 text-white/70">
-                        <ul className="list-disc pl-5 space-y-2">
-                            <li>Publicação rápida</li>
-                            <li>UTM preservada</li>
-                            <li>Backredirect para o checkout</li>
-                            <li>Botão para WhatsApp na página de obrigado</li>
-                        </ul>
-                    </AccordionContent>
-                </AccordionItem>
-            </Accordion>
         </div>
       </div>
     </footer>
