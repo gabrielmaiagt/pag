@@ -39,14 +39,6 @@ export default function RootLayout({
           {children}
         </FirebaseClientProvider>
         <Toaster />
-        <div className="md:hidden fixed bottom-3 inset-x-3 z-50">
-          <a href="#comprar"
-             className="block w-full text-center h-12 leading-[48px] rounded-2xl font-semibold
-                        shadow-[0_10px_30px_-10px_rgba(34,211,238,.6)]
-                        bg-[var(--accent)] text-[#042026]">
-            QUERO CONSTRUIR MINHA PÁGINA
-          </a>
-        </div>
       </body>
     </html>
   );
