@@ -1,3 +1,4 @@
+'use client';
 import type { FC } from 'react';
 import Image from 'next/image';
 import {
@@ -8,6 +9,8 @@ import {
   CarouselPrevious,
 } from '@/components/ui/carousel';
 import { CTAButton } from '../cta-button';
+import React from 'react';
+import Autoplay from "embla-carousel-autoplay"
 
 const images = [
   {
@@ -25,6 +28,9 @@ const images = [
 ];
 
 const Proof: FC = () => {
+    const plugin = React.useRef(
+      Autoplay({ delay: 2000, stopOnInteraction: true })
+    )
   return (
     <section className="py-12 md:py-16">
       <div className="max-w-5xl mx-auto px-4 md:px-6">
@@ -38,11 +44,14 @@ const Proof: FC = () => {
         </div>
 
         <Carousel
+          plugins={[plugin.current]}
           opts={{
             align: 'start',
             loop: true,
           }}
           className="w-full max-w-4xl mx-auto"
+          onMouseEnter={plugin.current.stop}
+          onMouseLeave={plugin.current.reset}
         >
           <CarouselContent>
             {images.map((image, index) => (
