@@ -6,7 +6,6 @@ import Proof from '@/components/landing/proof';
 import Faq from '@/components/landing/faq';
 import FinalCta from '@/components/landing/final-cta';
 import Footer from '@/components/landing/footer';
-import StickyMobileCta from '@/components/landing/sticky-mobile-cta';
 
 export default function Home() {
   return (
@@ -21,7 +20,6 @@ export default function Home() {
         <FinalCta />
       </main>
       <Footer />
-      <StickyMobileCta />
     </div>
   );
 }

@@ -13,7 +13,7 @@ const Footer: FC = () => {
       <div className="container mx-auto max-w-6xl px-4">
         <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
           <div className="text-sm">
-            © {new Date().getFullYear()} Seu Nome. Todos os direitos reservados.
+            © {new Date().getFullYear()} Gabriel Maia. Todos os direitos reservados.
           </div>
           <div className="flex space-x-6 text-sm">
             <Link href="#" className="hover:text-white">
