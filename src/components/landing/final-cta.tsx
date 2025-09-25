@@ -1,7 +1,7 @@
 import type { FC } from 'react';
 import { CTAButton } from '@/components/cta-button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Check, Gift, Users, FileText } from 'lucide-react';
+import { ShieldCheck, Gift, Users, FileText } from 'lucide-react';
 
 const bonuses = [
   {
@@ -58,7 +58,7 @@ const FinalCta: FC = () => {
                 <span className="text-sm text-white/70">De <s className="line-through">R$ 341,00</s> por apenas:</span>
                 <div className="text-4xl md:text-5xl font-extrabold text-white mt-2">R$ 29,90</div>
               </div>
-              <p className="text-sm font-medium text-white/70">Pagamento único • Garantia de 7 dias</p>
+              <p className="text-sm font-medium text-white/70">Pagamento único • Acesso vitalício</p>
             </CardContent>
             <CardFooter className="flex flex-col gap-4 px-6 pb-8">
               <CTAButton href="/backredirect" className="w-full">
@@ -66,6 +66,12 @@ const FinalCta: FC = () => {
               </CTAButton>
             </CardFooter>
           </Card>
+          <div className="mt-8 flex items-center justify-center gap-3 text-white/70">
+            <ShieldCheck className="h-6 w-6 text-cyan-400" />
+            <p className="font-semibold">
+              Garantia de 7 dias. Se não publicar sua página, reembolso total.
+            </p>
+          </div>
         </div>
       </div>
     </section>
