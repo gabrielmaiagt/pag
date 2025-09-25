@@ -36,35 +36,37 @@ const whatsappLink = process.env.NEXT_PUBLIC_WHATSAPP_LINK || '#';
 
 const Faq: FC = () => {
   return (
-    <section className="w-full py-12 md:py-24">
-      <div className="container mx-auto max-w-3xl px-4">
-        <div className="text-center mb-12">
-            <Button asChild variant="outline" className="rounded-2xl border-white/20 hover:bg-white/10 hover:text-white">
-                <Link href={whatsappLink} target='_blank' rel="noopener noreferrer">
-                    <MessageCircle className="h-5 w-5 mr-2"/>
-                    Dúvidas? Fale comigo no WhatsApp
-                </Link>
-            </Button>
-        </div>
+    <section className="w-full py-12 md:py-16">
+      <div className="max-w-5xl mx-auto px-4 md:px-6">
+         <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-10">
+                <Button asChild variant="outline" className="rounded-xl border-[var(--border)] bg-transparent hover:bg-white/5 hover:text-[var(--text)] text-[var(--muted)]">
+                    <Link href={whatsappLink} target='_blank' rel="noopener noreferrer">
+                        <MessageCircle className="h-4 w-4 mr-2"/>
+                        Dúvidas? Fale comigo no WhatsApp
+                    </Link>
+                </Button>
+            </div>
 
-        <div className="text-center">
-          <h2 className="text-2xl font-bold tracking-tighter md:text-4xl">
-            Perguntas Frequentes
-          </h2>
-        </div>
-        <div className="pt-10">
-          <Accordion type="single" collapsible className="w-full">
-            {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border-white/10">
-                <AccordionTrigger className="text-lg font-semibold text-left hover:no-underline">
-                  {faq.question}
-                </AccordionTrigger>
-                <AccordionContent className="pt-2 text-base text-white/70">
-                  {faq.answer}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
+            <div className="text-center">
+              <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight">
+                Perguntas Frequentes
+              </h2>
+            </div>
+            <div className="pt-8">
+              <Accordion type="single" collapsible className="w-full">
+                {faqs.map((faq, index) => (
+                  <AccordionItem key={index} value={`item-${index}`} className="border-[var(--border)]">
+                    <AccordionTrigger className="text-lg font-semibold text-left hover:no-underline text-[var(--text)]">
+                      {faq.question}
+                    </AccordionTrigger>
+                    <AccordionContent className="pt-2 text-base text-[var(--muted)]">
+                      {faq.answer}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </div>
         </div>
       </div>
     </section>

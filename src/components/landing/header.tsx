@@ -3,8 +3,8 @@ import Link from 'next/link';
 
 const Header: FC = () => {
   return (
-    <header className="w-full border-b border-white/10 bg-gray-900">
-      <div className="container mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
+    <header className="w-full bg-transparent">
+      <div className="max-w-5xl mx-auto px-4 md:px-6 flex h-16 items-center justify-between">
         <Link href="/" className="text-xl font-bold">
           Gabriel Maia
         </Link>

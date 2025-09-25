@@ -17,7 +17,7 @@ export function CTAButton({ href, children, className }: CTAButtonProps) {
   return (
     <Button
       asChild
-      className={`inline-flex h-14 items-center justify-center rounded-2xl bg-cyan-400 px-8 py-4 text-lg font-semibold text-gray-900 shadow transition hover:scale-[1.02] hover:bg-cyan-400/90 ${className}`}
+      className={className}
     >
       <Link href={finalHref}>{children}</Link>
     </Button>

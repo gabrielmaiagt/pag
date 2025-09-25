@@ -1,52 +1,44 @@
-import Image from 'next/image';
 import type { FC } from 'react';
 
-const placeholders = [
+const images = [
   {
-    src: 'https://picsum.photos/seed/mobile-preview/400/800',
-    alt: 'Preview no celular',
-    hint: 'mobile preview',
+    src: "https://images.unsplash.com/photo-1520977432201-b63e8ebc9d47?q=80&w=800&auto=format&fit=crop",
+    alt: "Preview no celular"
   },
   {
-    src: 'https://picsum.photos/seed/published-page/800/600',
-    alt: 'Página publicada',
-    hint: 'website screenshot',
+    src: "https://images.unsplash.com/photo-1559028006-448665bd7c2f?q=80&w=800&auto=format&fit=crop",
+    alt: "Página publicada"
   },
   {
-    src: 'https://picsum.photos/seed/before-after/800/600',
-    alt: 'Antes e Depois',
-    hint: 'code editor',
+    src: "https://images.unsplash.com/photo-1618761714954-0b8cd0026356?q=80&w=800&auto=format&fit=crop",
+    alt: "Antes e Depois"
   },
   {
-    src: 'https://picsum.photos/seed/button-working/800/600',
-    alt: 'Botão funcionando',
-    hint: 'user interface',
-  },
+    src: "https://images.unsplash.com/photo-1583336663277-620dc1996580?q=80&w=800&auto=format&fit=crop",
+    alt: "Botão funcionando"
+  }
 ];
 
 const Proof: FC = () => {
   return (
-    <section className="py-12 md:py-24 bg-gray-900/50">
-      <div className="container mx-auto max-w-6xl px-4">
-        <div className="grid grid-cols-2 gap-4">
-          {placeholders.map((p, index) => (
-            <div key={index} className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-white/10">
-              <Image
-                src={p.src}
-                alt={p.alt}
-                fill
-                className="object-cover"
-                data-ai-hint={p.hint}
-              />
-               <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
-                <span className="text-white font-semibold bg-black/50 px-3 py-1 rounded-md">{p.alt}</span>
-              </div>
-            </div>
+    <section className="py-12 md:py-16">
+      <div className="max-w-5xl mx-auto px-4 md:px-6">
+        <h2 className="text-2xl md:text-3xl font-extrabold mb-6">Na prática</h2>
+
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+          {images.map((image, index) => (
+            <figure key={index} className="relative overflow-hidden rounded-2xl border border-[var(--border)]">
+              <img src={image.src}
+                   alt={image.alt} className="h-40 md:h-44 w-full object-cover opacity-[.92]"></img>
+              <figcaption className="absolute bottom-2 left-2 text-xs font-semibold
+                                     bg-[var(--card)] backdrop-blur px-2.5 py-1 rounded-full border border-[var(--border)]">
+                {image.alt}
+              </figcaption>
+            </figure>
           ))}
         </div>
-        <p className="mt-6 text-center text-lg font-medium text-white/80">
-          Do zero ao ar em menos de 1 dia.
-        </p>
+
+        <p className="mt-3 text-sm text-[var(--muted)] text-center md:text-left">Do zero ao ar em menos de 1 dia.</p>
       </div>
     </section>
   );

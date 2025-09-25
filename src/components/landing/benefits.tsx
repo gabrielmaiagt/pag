@@ -1,46 +1,31 @@
-import { Layout, Feather, Plane, Users } from 'lucide-react';
 import type { FC } from 'react';
-
-const benefits = [
-  {
-    icon: <Layout className="h-8 w-8 text-cyan-400" />,
-    title: 'Autoria total',
-    description: 'Você decide a ordem e o estilo da página.',
-  },
-  {
-    icon: <Feather className="h-8 w-8 text-cyan-400" />,
-    title: 'Clareza de estrutura',
-    description: 'O que precisa estar ali para funcionar.',
-  },
-  {
-    icon: <Plane className="h-8 w-8 text-cyan-400" />,
-    title: 'Publicação rápida',
-    description: 'Do zero ao “no ar” em poucas horas.',
-  },
-  {
-    icon: <Users className="h-8 w-8 text-cyan-400" />,
-    title: 'Pronto para tráfego',
-    description: 'Leve, mobile-first e com CTA visível.',
-  },
-];
 
 const Benefits: FC = () => {
   return (
-    <section className="py-12 md:py-24 bg-gray-900/50">
-      <div className="container mx-auto max-w-6xl px-4">
-        <div className="text-center">
-          <h2 className="text-2xl font-bold tracking-tighter md:text-4xl">
-            Por que assim é mais simples
-          </h2>
-        </div>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {benefits.map((benefit, index) => (
-            <div key={index} className="rounded-2xl border border-white/10 bg-white/5 p-6 text-center backdrop-blur">
-              <div className="mb-4 inline-block">{benefit.icon}</div>
-              <h3 className="text-lg font-bold">{benefit.title}</h3>
-              <p className="mt-2 text-sm text-white/70">{benefit.description}</p>
-            </div>
-          ))}
+    <section className="py-12 md:py-16">
+      <div className="max-w-5xl mx-auto px-4 md:px-6">
+        <h2 className="text-2xl md:text-3xl font-extrabold tracking-[-0.01em] mb-6">Por que assim é mais simples</h2>
+
+        <div className="grid md:grid-cols-2 gap-4 md:gap-5">
+          <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 md:p-6">
+            <h3 className="font-semibold mb-1.5">Autoria total</h3>
+            <p className="text-[var(--muted)]">Você decide o layout, a ordem das seções e o tom da página.</p>
+          </div>
+
+          <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 md:p-6">
+            <h3 className="font-semibold mb-1.5">Clareza de estrutura</h3>
+            <p className="text-[var(--muted)]">O que precisa estar ali para funcionar: hero, prova, oferta, FAQ e CTA.</p>
+          </div>
+
+          <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 md:p-6">
+            <h3 className="font-semibold mb-1.5">Publicação rápida</h3>
+            <p className="text-[var(--muted)]">Do zero ao “no ar” em poucas horas, sem depender de ninguém.</p>
+          </div>
+
+          <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 md:p-6">
+            <h3 className="font-semibold mb-1.5">Pronto para tráfego</h3>
+            <p className="text-[var(--muted)]">Página leve, mobile-first e CTA sempre visível.</p>
+          </div>
         </div>
       </div>
     </section>
