@@ -2,6 +2,7 @@ import Header from '@/components/landing/header';
 import Hero from '@/components/landing/hero';
 import Benefits from '@/components/landing/benefits';
 import WhatYouGet from '@/components/landing/what-you-get';
+import Funnels from '@/components/landing/funnels';
 import Proof from '@/components/landing/proof';
 import Faq from '@/components/landing/faq';
 import FinalCta from '@/components/landing/final-cta';
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <Benefits />
         <WhatYouGet />
+        <Funnels />
         <Proof />
         <FinalCta />
         <Faq />
